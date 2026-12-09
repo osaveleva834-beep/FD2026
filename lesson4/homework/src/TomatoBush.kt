@@ -18,6 +18,7 @@ class TomatoBush(private val variety: String? = null) {
         return ripeTomatoes.firstOrNull()
     }
 
+
     fun harvest(): Tomato {
         return ripeTomatoes.removeFirstOrNull() ?: noTomato()
     }

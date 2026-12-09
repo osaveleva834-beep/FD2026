@@ -48,4 +48,5 @@ fun main() {
     }
     showHarvest(bush)
     check(bush.peek() == null)
+
 }

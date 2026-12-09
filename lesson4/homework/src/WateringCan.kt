@@ -17,6 +17,7 @@ class WateringCan(private val capacity: Int = 2) {
         }
     }
 
+
     fun refill(): Unit {
         water = capacity
     }
